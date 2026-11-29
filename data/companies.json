@@ -13804,6 +13804,13 @@
     "site": "External"
   },
   {
+    "name": "Hdpc",
+    "slug": "hdpc.fa.us2.oraclecloud.com",
+    "ats": "oracle",
+    "host": "hdpc.fa.us2.oraclecloud.com",
+    "site": "CX_3002"
+  },
+  {
     "name": "Headlands Tech Holdings",
     "slug": "headlandstechnologiesllc",
     "ats": "greenhouse"
@@ -25258,6 +25265,11 @@
     "ats": "workday",
     "wd": "wd12",
     "site": "RHH"
+  },
+  {
+    "name": "Rivasolutionsinc",
+    "slug": "rivasolutionsinc",
+    "ats": "greenhouse"
   },
   {
     "name": "Riverdale",
