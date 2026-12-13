@@ -1747,6 +1747,13 @@
     "site": "ames"
   },
   {
+    "name": "Amfam",
+    "slug": "amfam",
+    "ats": "workday",
+    "wd": "wd1",
+    "site": "amfam-private"
+  },
+  {
     "name": "Amgen",
     "slug": "amgen",
     "ats": "workday",
