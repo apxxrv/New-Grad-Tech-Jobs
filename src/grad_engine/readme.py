@@ -364,8 +364,8 @@ def _header(cfg: dict, total_open: int, companies: int, new_week: int,
         "> **⭐ Star this repo** to save it and get updates when new roles are added.",
         "",
         "Instead of refreshing a dozen career pages by hand, it reads company "
-        "hiring feeds directly and keeps one live list — newest roles on top, "
-        "refreshed automatically throughout the day.",
+        "hiring feeds directly and keeps one list, newest roles first. "
+        "Check the data timestamp before applying.",
         "",
         # Native signup posts into our own Supabase list (RLS: insert-only).
         # The Feedrabbit link is the zero-account fallback via the raw feed URL,
@@ -381,8 +381,8 @@ def _header(cfg: dict, total_open: int, companies: int, new_week: int,
         "and rebuild this page. GitHub Actions can delay or skip scheduled runs; "
         "the data-as-of timestamp above shows the last completed refresh.",
         "",
-        "Every link comes straight from the source — so it's real and current, "
-        "not a stale list someone forgot to update. Speed matters.",
+        "If a refresh fails its coverage or accuracy checks, the last successful "
+        "snapshot stays online. Follow the employer link to confirm a role is still open.",
         "",
         "## What makes this different",
         "",

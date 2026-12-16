@@ -8,7 +8,7 @@
 
 ### 1063 open roles (560 listed below) · 131 new this week
 
-5,303 employers tracked · data as of Nov 16, 2026 at 00:34 UTC
+5,543 employers tracked · data as of Nov 16, 2026 at 00:34 UTC
 
 _558 have a class year the employer stated · 505 are recent postings whose class year isn't stated (listed separately, never mixed in)._
 
@@ -19,7 +19,7 @@ _558 have a class year the employer stated · 505 are recent postings whose clas
 > [!TIP]
 > **⭐ Star this repo** to save it and get updates when new roles are added.
 
-Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one live list — newest roles on top, refreshed automatically throughout the day.
+Instead of refreshing a dozen career pages by hand, it reads company hiring feeds directly and keeps one list, newest roles first. Check the data timestamp before applying.
 
 **🔔 New roles in your inbox:** native email digests are not configured for this repo. Use [Feedrabbit RSS-to-email](https://feedrabbit.com/subscriptions/new?url=https%3A%2F%2Fraw.githubusercontent.com%2Fapxxrv%2FNew-Grad-Tech-Jobs%2Fmain%2Fdocs%2Ffeed.xml) or subscribe to the [RSS feed](https://apxxrv.github.io/New-Grad-Tech-Jobs/feed.xml). Feedrabbit is a separate service; delivery follows its own plan and schedule.
 
@@ -29,7 +29,7 @@ Instead of refreshing a dozen career pages by hand, it reads company hiring feed
 
 This is an engine, not a hand-kept list. It is scheduled to poll company career feeds every 30 minutes, find new grad roles, remove duplicates, and rebuild this page. GitHub Actions can delay or skip scheduled runs; the data-as-of timestamp above shows the last completed refresh.
 
-Every link comes straight from the source — so it's real and current, not a stale list someone forgot to update. Speed matters.
+If a refresh fails its coverage or accuracy checks, the last successful snapshot stays online. Follow the employer link to confirm a role is still open.
 
 ## What makes this different
 
@@ -40,7 +40,7 @@ Every link comes straight from the source — so it's real and current, not a st
 | 📆 **A real date on nearly every role** | Taken from the job portal itself wherever the portal states one, so newest-first actually means newest. The exact coverage figure is printed at the bottom of this page every run. |
 | 🧰 **Skill tags + pay, extracted** | Every posting's text is scanned for the stack it wants (Python, C++, PyTorch, …) and the pay it states — searchable on the [dashboard](https://apxxrv.github.io/New-Grad-Tech-Jobs/), and included in the CSV and API. |
 | 🔔 **Alerts your way** | [RSS-to-email](https://feedrabbit.com/subscriptions/new?url=https%3A%2F%2Fraw.githubusercontent.com%2Fapxxrv%2FNew-Grad-Tech-Jobs%2Fmain%2Fdocs%2Ffeed.xml) or [RSS](https://apxxrv.github.io/New-Grad-Tech-Jobs/feed.xml) — point any reader, or a Slack/Discord RSS integration, at it. Plus a [live dashboard](https://apxxrv.github.io/New-Grad-Tech-Jobs/) with search, filters, and a saved-roles list that never leaves your browser. |
-| ⚙️ **An engine, not a spreadsheet** | 5,663 job-board endpoints (5,303 distinct employers; some run more than one board) scheduled for polling every 30 minutes. Full source and tests in this repo. |
+| ⚙️ **An engine, not a spreadsheet** | 5,926 job-board endpoints (5,543 distinct employers; some run more than one board) scheduled for polling every 30 minutes. Full source and tests in this repo. |
 
 ## Scope
 
@@ -306,11 +306,11 @@ These postings never name a class year — not in the title, not in the posting 
 
 | Company | Role | Apply | Location | Skills | Posted |
 |---|---|---|---|---|---|
-| Fidelity Investments ✓ | Full Stack Engineer (backend API, AWS) 🛂 🆕 | [Apply](https://fmr.wd1.myworkdayjobs.com/targeted/job/Durham-NC/Full-Stack-Engineer--backend-API--AWS-_2137360) | Durham, NC | Python, Java, Node.js, Git | Nov 13, 2026 |
-| Triumph | Data Engineer 🆕 | [Apply](https://jobs.ashbyhq.com/triumph-arcade/8863c7e0-60a5-4775-b15b-d0e46329a230) | San Francisco HQ | No skills listed | Nov 13, 2026 |
-| Twitch | Software Engineer I, Payments 🆕 | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8943553002) | San Francisco, CA | Java, C++, Ruby, AWS | Nov 13, 2026 |
-| Emerson Electric | Software Engineer - Applied AI 🛂 🆕 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013909) | Austin, TX, United States | Python, PyTorch, scikit-learn, Pandas | Nov 13, 2026 |
-| Tranetechn​ologies | HVAC Project Developer 🆕 | [Apply](https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Willowbrook-Illinois/HVAC-Project-Developer_JR-6517-1) | Willowbrook, Illinois | No skills listed | Nov 13, 2026 |
+| Fidelity Investments ✓ | Full Stack Engineer (backend API, AWS) 🛂 | [Apply](https://fmr.wd1.myworkdayjobs.com/targeted/job/Durham-NC/Full-Stack-Engineer--backend-API--AWS-_2137360) | Durham, NC | Python, Java, Node.js, Git | Nov 13, 2026 |
+| Triumph | Data Engineer | [Apply](https://jobs.ashbyhq.com/triumph-arcade/8863c7e0-60a5-4775-b15b-d0e46329a230) | San Francisco HQ | No skills listed | Nov 13, 2026 |
+| Twitch | Software Engineer I, Payments | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8943553002) | San Francisco, CA | Java, C++, Ruby, AWS | Nov 13, 2026 |
+| Emerson Electric | Software Engineer - Applied AI 🛂 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013909) | Austin, TX, United States | Python, PyTorch, scikit-learn, Pandas | Nov 13, 2026 |
+| Tranetechn​ologies | HVAC Project Developer | [Apply](https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Willowbrook-Illinois/HVAC-Project-Developer_JR-6517-1) | Willowbrook, Illinois | No skills listed | Nov 13, 2026 |
 | Bland AI | Internal Platform Engineer | [Apply](https://jobs.ashbyhq.com/bland/b9784fd8-1cc7-44fc-8fb7-78792c24e9f5) | San Francisco | Python, TypeScript | Nov 13, 2026 |
 | Cambridge Mobile Telematics ✓ | Software Engineer I, Cloud | [Apply](https://job-boards.greenhouse.io/cmt/jobs/8385978) | Cambridge, MA | Python, Swift, Kotlin, React | Nov 13, 2026 |
 | Planet Technologies | Data Analyst | [Apply](https://jobs.lever.co/planettechnologies/38ff5246-4074-4e57-ae32-07b8d7802fe5) | Washington, DC | No skills listed | Nov 13, 2026 |
