@@ -39,6 +39,7 @@ h1{font-size:clamp(40px,4.5vw,64px);letter-spacing:-2px;margin:0 0 10px}
 h1 span{color:var(--accent)}
 .intro p{color:var(--muted);font-size:18px;margin:0}
 .intro .freshness{font-size:12px;margin-top:10px;color:var(--muted)}
+.intro .freshness.stale{color:var(--txt);font-weight:600}
 .primary-filters{display:grid;grid-template-columns:minmax(240px,1fr) 180px 210px 145px;gap:16px;align-items:end}
 .filters label{display:block;font-size:14px;color:var(--muted)}
 .filters label input[type=search],.filters select{display:block;width:100%;margin-top:7px}
@@ -4349,6 +4350,15 @@ footer p{max-width:100ch}
       rows = Array.prototype.slice.call(document.getElementById('rows').rows),
       count = document.getElementById('count');
 
+  // Pages keeps serving the last successful snapshot when a refresh fails.
+  // Readers need the age of the data, not the time the HTML was rendered.
+  var fetchedAt = Date.parse(document.body.dataset.asOf);
+  var freshness = document.querySelector('.intro .freshness');
+  if (!Number.isFinite(fetchedAt) || Date.now() - fetchedAt > 86400000) {
+    freshness.classList.add('stale');
+    freshness.textContent += ' · Updates delayed. Check the employer’s listing before applying.';
+  }
+
   // --- saved roles -----------------------------------------------------------
   // Deliberately localStorage and nothing else: a tracker that needs an account
   // is a tracker most people bounce off, and we have no business holding anyone's
@@ -4430,7 +4440,7 @@ footer p{max-width:100ch}
   });
 
   function cutoffISO(days) {
-    var d = new Date(new Date(document.body.dataset.asOf).getTime() - days * 86400000);
+    var d = new Date(Date.now() - days * 86400000);
     return d.toISOString().slice(0, 10);
   }
   // What each sponsorship option actually means. The old single "F-1 friendly"

@@ -296,9 +296,17 @@ def main() -> None:
         # underneath it. Gate on the registry-wide figure too.
         reg = stats.get("fetch_success_rate_registry")
         if isinstance(reg, (int, float)) and reg < _MIN_REGISTRY_RATE:
+            # A provider outage and a growing quarantine need different fixes.
+            errors = stats.get("errors_by_source")
+            counts = []
+            if isinstance(errors, dict):
+                counts = [(n, source) for source, n in errors.items() if isinstance(n, int) and n > 0]
+            largest = ", ".join(f"{source}: {n}" for n, source in sorted(counts, reverse=True)[:3])
             gates.append(
                 f"  [registry-decay] only {reg:.1%} of the full registry returned "
-                f"(floor {_MIN_REGISTRY_RATE:.0%}) — quarantined boards are growing"
+                f"(floor {_MIN_REGISTRY_RATE:.0%}); quarantined: {stats.get('quarantined', '?')}; "
+                f"fetch errors: {stats.get('fetch_errors', '?')}"
+                + (f" (largest sources: {largest})" if largest else "")
             )
         # A run that read almost nothing completely is not a snapshot worth
         # publishing, even if the roles it did see look fine.

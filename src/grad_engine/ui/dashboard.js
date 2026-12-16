@@ -11,6 +11,15 @@
       rows = Array.prototype.slice.call(document.getElementById('rows').rows),
       count = document.getElementById('count');
 
+  // Pages keeps serving the last successful snapshot when a refresh fails.
+  // Readers need the age of the data, not the time the HTML was rendered.
+  var fetchedAt = Date.parse(document.body.dataset.asOf);
+  var freshness = document.querySelector('.intro .freshness');
+  if (!Number.isFinite(fetchedAt) || Date.now() - fetchedAt > 86400000) {
+    freshness.classList.add('stale');
+    freshness.textContent += ' · Updates delayed. Check the employer’s listing before applying.';
+  }
+
   // --- saved roles -----------------------------------------------------------
   // Deliberately localStorage and nothing else: a tracker that needs an account
   // is a tracker most people bounce off, and we have no business holding anyone's
@@ -92,7 +101,7 @@
   });
 
   function cutoffISO(days) {
-    var d = new Date(new Date(document.body.dataset.asOf).getTime() - days * 86400000);
+    var d = new Date(Date.now() - days * 86400000);
     return d.toISOString().slice(0, 10);
   }
   // What each sponsorship option actually means. The old single "F-1 friendly"
