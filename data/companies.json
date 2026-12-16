@@ -9693,6 +9693,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Drsquatch",
+    "slug": "drsquatch",
+    "ats": "greenhouse"
+  },
+  {
     "name": "Drug Hunter",
     "slug": "drug-hunter",
     "ats": "workable"
@@ -14245,6 +14250,11 @@
     "site": "hpinc"
   },
   {
+    "name": "Helsing",
+    "slug": "282fac21-5bf2-4821-b2e2-c3b80daa375d",
+    "ats": "ashby"
+  },
+  {
     "name": "Hendrick Motorsports",
     "slug": "hendrick",
     "ats": "workday",
@@ -14807,6 +14817,11 @@
     "name": "Huckberry",
     "slug": "huckberry",
     "ats": "workable"
+  },
+  {
+    "name": "HUD",
+    "slug": "hud",
+    "ats": "ashby"
   },
   {
     "name": "Hudl",
@@ -16860,6 +16875,11 @@
   {
     "name": "Keyfactor",
     "slug": "keyfactorinc",
+    "ats": "greenhouse"
+  },
+  {
+    "name": "Keyfactor",
+    "slug": "keyfactorinccampusrecruiting",
     "ats": "greenhouse"
   },
   {
@@ -23420,6 +23440,11 @@
     "ats": "workday",
     "wd": "wd3",
     "site": "jobs-and-careers"
+  },
+  {
+    "name": "Philo Labs",
+    "slug": "philolabs",
+    "ats": "ashby"
   },
   {
     "name": "PHINIA",
