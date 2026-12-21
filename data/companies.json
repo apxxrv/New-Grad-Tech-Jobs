@@ -10277,6 +10277,13 @@
     "ats": "lever"
   },
   {
+    "name": "Elliott Davis",
+    "slug": "elliottdavis",
+    "ats": "workday",
+    "wd": "wd5",
+    "site": "ED"
+  },
+  {
     "name": "Ellipsis Labs",
     "slug": "ellipsislabs",
     "ats": "ashby"
@@ -22956,6 +22963,11 @@
     "ats": "lever"
   },
   {
+    "name": "Palisade Research",
+    "slug": "palisade-research",
+    "ats": "ashby"
+  },
+  {
     "name": "Pallet",
     "slug": "pallet",
     "ats": "greenhouse"
@@ -28809,6 +28821,13 @@
     "site": "secu"
   },
   {
+    "name": "State of Georgia",
+    "slug": "georgia",
+    "ats": "workday",
+    "wd": "wd5",
+    "site": "TGC"
+  },
+  {
     "name": "State of Nebraska",
     "slug": "son",
     "ats": "workday",
@@ -31464,6 +31483,11 @@
     "name": "Tutor Intelligence",
     "slug": "tutorintelligence",
     "ats": "lever"
+  },
+  {
+    "name": "Tutor Intelligence",
+    "slug": "tutor-intelligence",
+    "ats": "ashby"
   },
   {
     "name": "Tutor Perini Corporation",
