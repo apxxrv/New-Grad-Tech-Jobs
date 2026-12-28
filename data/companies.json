@@ -14003,6 +14003,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Grit Marketing",
+    "slug": "grit-marketing",
+    "ats": "rippling"
+  },
+  {
     "name": "Gritt Robotics Inc",
     "slug": "gritt",
     "ats": "ashby"
@@ -20213,6 +20218,11 @@
     "ats": "oracle",
     "host": "hcor.fa.us2.oraclecloud.com",
     "site": "CX_1"
+  },
+  {
+    "name": "Midtown Home Improvements",
+    "slug": "midtown-home-improvements",
+    "ats": "breezy"
   },
   {
     "name": "Midwest Heritage",
@@ -29036,6 +29046,11 @@
     "ats": "rippling"
   },
   {
+    "name": "Spring Eq",
+    "slug": "spring-eq",
+    "ats": "rippling"
+  },
+  {
     "name": "Spring Venture Group",
     "slug": "SpringVentureGroup1",
     "ats": "smartrecruiters"
@@ -30283,6 +30298,13 @@
     "ats": "workday",
     "wd": "wd5",
     "site": "taylormadegolf"
+  },
+  {
+    "name": "Tbc",
+    "slug": "tbc",
+    "ats": "workday",
+    "wd": "wd12",
+    "site": "c7a9d1f8-2c44-4f8b-b9e3-7d9a12e5f6ab"
   },
   {
     "name": "TC Energy",
