@@ -1524,6 +1524,11 @@
     "site": "AlteryxCareers"
   },
   {
+    "name": "Altis",
+    "slug": "altis",
+    "ats": "ashby"
+  },
+  {
     "name": "Altium Packaging",
     "slug": "ccc",
     "ats": "workday",
@@ -7869,6 +7874,11 @@
     "name": "Confluent",
     "slug": "confluent",
     "ats": "ashby"
+  },
+  {
+    "name": "Confluent",
+    "slug": "confluent",
+    "ats": "breezy"
   },
   {
     "name": "ConnectDER",
@@ -17247,6 +17257,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Kepora",
+    "slug": "kepora",
+    "ats": "ashby"
+  },
+  {
     "name": "Kestra",
     "slug": "kestra-medical-technologies-inc",
     "ats": "workable"
@@ -18643,6 +18658,11 @@
     "name": "Loop",
     "slug": "loop",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Loop",
+    "slug": "loop",
+    "ats": "rippling"
   },
   {
     "name": "Loram",
@@ -22711,6 +22731,13 @@
     "name": "One Robot",
     "slug": "onerobot",
     "ats": "ashby"
+  },
+  {
+    "name": "One10Llc",
+    "slug": "one10llc",
+    "ats": "workday",
+    "wd": "wd108",
+    "site": "one10"
   },
   {
     "name": "OneDigital",
