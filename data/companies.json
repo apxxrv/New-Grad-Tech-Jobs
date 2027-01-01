@@ -6212,6 +6212,13 @@
     "site": "CBC_Radio-Canada_Jobs"
   },
   {
+    "name": "Cbha",
+    "slug": "cbha.fa.us2.oraclecloud.com",
+    "ats": "oracle",
+    "host": "cbha.fa.us2.oraclecloud.com",
+    "site": "CX_1"
+  },
+  {
     "name": "Cboe",
     "slug": "cboe",
     "ats": "workday",
@@ -7035,6 +7042,11 @@
     "name": "Citylogix Inc.",
     "slug": "citylogix",
     "ats": "rippling"
+  },
+  {
+    "name": "Cityofnewyork",
+    "slug": "CityOfNewYork",
+    "ats": "smartrecruiters"
   },
   {
     "name": "Civica",
@@ -8628,6 +8640,13 @@
     "site": "CSL_External"
   },
   {
+    "name": "Cspire Telapex",
+    "slug": "cspire-telapex",
+    "ats": "workday",
+    "wd": "wd12",
+    "site": "internships"
+  },
+  {
     "name": "CSX",
     "slug": "fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com",
     "ats": "oracle",
@@ -8791,6 +8810,11 @@
   {
     "name": "Cybereason",
     "slug": "cybereason",
+    "ats": "greenhouse"
+  },
+  {
+    "name": "Cybermediatechnologies",
+    "slug": "cybermediatechnologies",
     "ats": "greenhouse"
   },
   {
@@ -10209,6 +10233,13 @@
     "site": "apply"
   },
   {
+    "name": "Ebfr",
+    "slug": "ebfr.fa.us2.oraclecloud.com",
+    "ats": "oracle",
+    "host": "ebfr.fa.us2.oraclecloud.com",
+    "site": "CX_3001"
+  },
+  {
     "name": "Echo Global Logistics",
     "slug": "echo",
     "ats": "workday",
@@ -10229,6 +10260,20 @@
     "name": "Echodyne",
     "slug": "echodyneinternships",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Eckb",
+    "slug": "eckb.fa.us2.oraclecloud.com",
+    "ats": "oracle",
+    "host": "eckb.fa.us2.oraclecloud.com",
+    "site": "CX_1020"
+  },
+  {
+    "name": "Eckb",
+    "slug": "eckb.fa.us2.oraclecloud.com",
+    "ats": "oracle",
+    "host": "eckb.fa.us2.oraclecloud.com",
+    "site": "CX_1001"
   },
   {
     "name": "eClerx",
@@ -10311,6 +10356,13 @@
     "name": "Egra",
     "slug": "egra",
     "ats": "ashby"
+  },
+  {
+    "name": "Eifn",
+    "slug": "eifn.fa.us6.oraclecloud.com",
+    "ats": "oracle",
+    "host": "eifn.fa.us6.oraclecloud.com",
+    "site": "CX_3001"
   },
   {
     "name": "Eigen Labs",
@@ -11505,6 +11557,13 @@
     "site": "f5jobs"
   },
   {
+    "name": "Fa Etnv Saasfaprod1",
+    "slug": "fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com",
+    "ats": "oracle",
+    "host": "fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com",
+    "site": "CX_4003"
+  },
+  {
     "name": "Fab2",
     "slug": "fab2",
     "ats": "ashby"
@@ -11779,6 +11838,11 @@
     "name": "Felix Magazine",
     "slug": "LuxeMediaLLC",
     "ats": "smartrecruiters"
+  },
+  {
+    "name": "Fellers",
+    "slug": "fellers",
+    "ats": "rippling"
   },
   {
     "name": "Fellow",
@@ -20346,6 +20410,13 @@
     "site": "universityrecruiting"
   },
   {
+    "name": "Mii",
+    "slug": "mii",
+    "ats": "workday",
+    "wd": "wd5",
+    "site": "csm"
+  },
+  {
     "name": "Mikata Health",
     "slug": "mikata",
     "ats": "rippling"
@@ -27025,6 +27096,11 @@
     "site": "JoinRush"
   },
   {
+    "name": "Rushdownstudios",
+    "slug": "rushdownstudios",
+    "ats": "greenhouse"
+  },
+  {
     "name": "Russell Investments",
     "slug": "russell",
     "ats": "workday",
@@ -31283,6 +31359,11 @@
     "ats": "lever"
   },
   {
+    "name": "Therabody",
+    "slug": "therabody",
+    "ats": "rippling"
+  },
+  {
     "name": "Thermo Fisher Scientific",
     "slug": "thermofisher",
     "ats": "workday",
@@ -33431,6 +33512,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Verndale Llc",
+    "slug": "verndale-llc",
+    "ats": "rippling"
+  },
+  {
     "name": "Verne Robotics",
     "slug": "verne",
     "ats": "ashby"
@@ -35149,6 +35235,11 @@
     "ats": "workday",
     "wd": "wd503",
     "site": "zepinccareers"
+  },
+  {
+    "name": "Zerohomes",
+    "slug": "zerohomes",
+    "ats": "ashby"
   },
   {
     "name": "ZeroMark",
